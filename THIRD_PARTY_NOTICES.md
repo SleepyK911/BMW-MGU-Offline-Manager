@@ -6,6 +6,7 @@ Copyright © 2026 Kan Ning and contributors for the original manager code and do
 | --- | --- | --- |
 | MGU Store installer | `robertnisipeanu/mgu-store`, commit `407f13e2091a028f7855568c51ba36f10dfab40d`, unmodified `deploy/mgu-install.js` | [GPL-3.0](licenses/MGU-Store-GPL-3.0.txt), GPL-3.0-or-later as stated upstream |
 | Node.js runtime | Windows x64 26.13.1, official release binary | [Node.js and bundled dependency licenses](licenses/Node.js-LICENSE.txt) |
+| [truststore](https://github.com/sethmlarson/truststore) | 0.10.4, Windows TLS certificate validation | [MIT](licenses/truststore-LICENSE.txt) |
 | Python runtime | CPython 3.14.6, included by PyInstaller in the Windows release | [Python license and acknowledgments](licenses/Python-LICENSE.txt) |
 | Tcl/Tk | Included by the Python distribution and PyInstaller | [Tcl/Tk notices](licenses/Tcl-Tk-license.terms), also retained in the packaged runtime where supplied |
 | PyInstaller | 6.22.3 bootloader and packaging tooling | [License with bootloader exception](licenses/PyInstaller-COPYING.txt) |

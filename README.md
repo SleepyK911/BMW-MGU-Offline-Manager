@@ -5,7 +5,7 @@
 **BMW MGU 离线仓库管理器**  
 在 Windows 上整理软件源、比较版本，制作 MGU Store 全量与增量 USB 部署包。
 
-[![Release](https://img.shields.io/badge/release-1.2.1-1761bc)](https://github.com/SleepyK911/BMW-MGU-Offline-Manager/releases/latest)
+[![Release](https://img.shields.io/badge/release-1.2.2-1761bc)](https://github.com/SleepyK911/BMW-MGU-Offline-Manager/releases/latest)
 [![Windows](https://img.shields.io/badge/platform-Windows%20x64-1761bc)](#下载与开始使用)
 [![License](https://img.shields.io/badge/license-GPL--3.0--or--later-blue)](LICENSE)
 
@@ -38,8 +38,10 @@
 
 ## 下载与开始使用
 
-1. 从 [最新发布页](https://github.com/SleepyK911/BMW-MGU-Offline-Manager/releases/latest) 下载 `BMW_MGU_Offline_Manager_1.2.1_Windows_x64.zip`。
-2. 解压到可写入的文件夹，双击 `BMW_MGU_Offline_Manager.exe`。保留旁边的 `_internal` 文件夹。便携包已包含 Python、Tk 和 Node.js。
+**1.2.2 修复 Windows 上多个来源同时提示证书过期的问题。** 升级时先退出旧版，再安装或解压新版。默认数据目录中的来源、缓存和部署记录会继续使用。如需管理旧部署包，请将原目录的 `USB` 文件夹复制到新目录。若仍有证书错误，请核对系统日期、时间及时区，并检查代理或网络提供的证书是否有效。
+
+1. 从 [最新发布页](https://github.com/SleepyK911/BMW-MGU-Offline-Manager/releases/latest) 选择安装版 `BMW_MGU_Offline_Manager_1.2.2_Setup_x64.exe` 或便携版 `BMW_MGU_Offline_Manager_1.2.2_Windows_x64.zip`。
+2. 安装版只为当前用户安装，从开始菜单启动，程序位于 `%LOCALAPPDATA%\Programs\BMW MGU Offline Manager`。便携版请解压到可写入的文件夹，双击 `BMW_MGU_Offline_Manager.exe`。保留旁边的 `_internal` 文件夹。便携包已包含 Python、Tk 和 Node.js。
 3. 已有本工具生成的完整部署 ZIP 或 USB 目录时，使用「导入与其他导出」读取。首次完整导入或生成的包会成为固定基线。
 4. 点击「检查在线版本」，或直接「生成最新版 ZIP」。导出结果位于 EXE 旁的 `USB` 文件夹。
 5. 将部署 ZIP 解压到车机可读取的 U 盘根目录，确认根目录直接包含 `mgu-repo`。在车机 **MGU Store → USB** 中按需安装或更新。
