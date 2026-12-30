@@ -1,9 +1,11 @@
 # Building the Windows release
 
-Use Windows x64 with CPython 3.14.6 and Tkinter. Install PyInstaller 6.22.3 in the selected Python environment, then run the supplied PowerShell build script from the repository root.
+To also create the per-user installer after building the portable app, run `makensis tools/setup.nsi` from the repository root with NSIS 3 (tested with electron-builder NSIS 3.0.4.1). The installer is written under `dist`.
+
+Use Windows x64 with CPython 3.14.6 and Tkinter. Install truststore 0.10.4 and PyInstaller 6.22.3 in the selected Python environment, then run the supplied PowerShell build script from the repository root.
 
 ```powershell
-python -m pip install pyinstaller==6.22.3 pyinstaller-hooks-contrib==2026.10
+python -m pip install truststore==0.10.4 pyinstaller==6.22.3 pyinstaller-hooks-contrib==2026.10
 powershell -File tools/build_windows.ps1
 ```
 
