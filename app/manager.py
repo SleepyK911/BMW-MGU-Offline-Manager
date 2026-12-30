@@ -23,7 +23,7 @@ INK = '#1c2d41'
 MUTED = '#4c6378'
 BLUE = '#1761bc'
 LINE = '#dce5ee'
-VERSION = '1.2.1'
+VERSION = '1.2.2'
 
 
 def local_time(value):

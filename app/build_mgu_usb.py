@@ -58,6 +58,12 @@ class SafeRedirect(urllib.request.HTTPRedirectHandler):
 
 def make_opener(proxy=None):
     handlers = [SafeRedirect()]
+    if os.name == 'nt':
+        # Use Windows chain building for all HTTPS requests, including redirects.
+        import ssl
+        import truststore
+        context = truststore.SSLContext(ssl.PROTOCOL_TLS_CLIENT)
+        handlers.append(urllib.request.HTTPSHandler(context=context))
     if proxy:
         handlers.append(urllib.request.ProxyHandler({'https': proxy, 'http': proxy}))
     return urllib.request.build_opener(*handlers)
